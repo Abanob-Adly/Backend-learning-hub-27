@@ -20,5 +20,6 @@ app.use("/auth", authRouter);
 // TODO: mount treasureRouter on "/treasures"
 app.use("/treasures", treasureRouter);
 // TODO: mount swagger UI on "/api-docs"
+app.use("/api-docs", swaggerUi.serve, swaggerUi.setup(swaggerSpec));
 
 export default app;
